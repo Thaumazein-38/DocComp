@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Doc Smasher</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <!-- PDF.js and jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <header class="app-header">
+        <a href="https://www.espn.com/mma/fighter/_/id/3093653/sean-strickland" target="_blank" class="logo-link" title="Sean Strickland ESPN Profile">
+            <img src="logo.png" alt="Sean Strickland Logo" class="logo">
+        </a>
+        <h1 class="top-title">Smart Doc Smasher</h1>
+    </header>
+
+    <main class="app-main">
+        <h2 class="center-title">SMASH YOUR FILE</h2>
+        
+        <div class="drop-zone" id="dropZone">
+            <div class="drop-zone-content">
+                <i class="fa-solid fa-file-shield drop-icon"></i>
+                <p>Drag & Drop your files here</p>
+                <p class="sub-text">or</p>
+                <input type="file" id="fileInput" multiple accept=".pdf,.ppt,.pptx,.doc,.docx,.hwp,.hwpx,.jpg,.jpeg,.png,.webp" hidden>
+                <button class="upload-btn" id="uploadBtn">BROWSE FILES</button>
+            </div>
+            <div class="supported-files">
+                <span class="file-badge"><i class="fa-solid fa-file-pdf"></i> PDF</span>
+                <span class="file-badge"><i class="fa-solid fa-file-powerpoint"></i> PPT</span>
+                <span class="file-badge"><i class="fa-solid fa-file-word"></i> DOC</span>
+                <span class="file-badge"><i class="fa-solid fa-file-lines"></i> HWP</span>
+                <span class="file-badge"><i class="fa-solid fa-image"></i> IMAGE</span>
+            </div>
+        </div>
+
+        <div class="file-list-container">
+            <ul id="fileList" class="file-list">
+                <!-- File items will be appended here -->
+            </ul>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

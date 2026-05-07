@@ -96,7 +96,18 @@ body {
     background: linear-gradient(to right, #fff, #888);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    text-shadow: 0 0 20px rgba(255,255,255,0.1);
+    animation: ufcSmash 1.2s infinite ease-in-out;
+}
+
+@keyframes ufcSmash {
+    0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 10px rgba(217, 28, 28, 0.4));
+    }
+    50% {
+        transform: scale(1.05) translateY(-2px);
+        filter: drop-shadow(0 0 25px rgba(217, 28, 28, 1)) drop-shadow(0 0 50px rgba(217, 28, 28, 0.6));
+    }
 }
 
 /* Drop Zone */

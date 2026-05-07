@@ -1,4 +1,20 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Background Music Setup
+    const bgMusic = document.getElementById('bgMusic');
+    if (bgMusic) {
+        bgMusic.volume = 0.5; // Set volume to 50%
+        bgMusic.play().catch(error => {
+            // Autoplay blocked, wait for user interaction
+            const startAudio = () => {
+                bgMusic.play();
+                document.removeEventListener('click', startAudio);
+                document.removeEventListener('keydown', startAudio);
+            };
+            document.addEventListener('click', startAudio);
+            document.addEventListener('keydown', startAudio);
+        });
+    }
+
     // Configure PDF.js worker
     if (window.pdfjsLib) {
         pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';

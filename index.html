@@ -29,21 +29,39 @@
     <main class="app-main">
         <h2 class="center-title">SMASH YOUR FILE</h2>
 
-        <div class="drop-zone" id="dropZone">
-            <div class="drop-zone-content">
-                <i class="fa-solid fa-file-shield drop-icon"></i>
-                <p>Drag & Drop your files here</p>
-                <p class="sub-text">or</p>
-                <input type="file" id="fileInput" multiple
-                    accept=".pdf,.ppt,.pptx,.doc,.docx,.hwp,.hwpx,.jpg,.jpeg,.png,.webp" hidden>
-                <button class="upload-btn" id="uploadBtn">BROWSE FILES</button>
+        <div class="arena-container">
+            <div class="fighter-poster left-poster">
+                <img src="chimaev_poster.png" alt="Khamzat Chimaev">
+                <div class="poster-overlay">
+                    <h3>KHAMZAT CHIMAEV</h3>
+                    <p>HALL OF FAME</p>
+                </div>
             </div>
-            <div class="supported-files">
-                <span class="file-badge"><i class="fa-solid fa-file-pdf"></i> PDF</span>
-                <span class="file-badge"><i class="fa-solid fa-file-powerpoint"></i> PPT</span>
-                <span class="file-badge"><i class="fa-solid fa-file-word"></i> DOC</span>
-                <span class="file-badge"><i class="fa-solid fa-file-lines"></i> HWP</span>
-                <span class="file-badge"><i class="fa-solid fa-image"></i> IMAGE</span>
+
+            <div class="drop-zone" id="dropZone">
+                <div class="drop-zone-content">
+                    <i class="fa-solid fa-file-shield drop-icon"></i>
+                    <p>Drag & Drop your files here</p>
+                    <p class="sub-text">or</p>
+                    <input type="file" id="fileInput" multiple
+                        accept=".pdf,.ppt,.pptx,.doc,.docx,.hwp,.hwpx,.jpg,.jpeg,.png,.webp" hidden>
+                    <button class="upload-btn" id="uploadBtn">BROWSE FILES</button>
+                </div>
+                <div class="supported-files">
+                    <span class="file-badge"><i class="fa-solid fa-file-pdf"></i> PDF</span>
+                    <span class="file-badge"><i class="fa-solid fa-file-powerpoint"></i> PPT</span>
+                    <span class="file-badge"><i class="fa-solid fa-file-word"></i> DOC</span>
+                    <span class="file-badge"><i class="fa-solid fa-file-lines"></i> HWP</span>
+                    <span class="file-badge"><i class="fa-solid fa-image"></i> IMAGE</span>
+                </div>
+            </div>
+
+            <div class="fighter-poster right-poster">
+                <img src="strickland_poster.png" alt="Sean Strickland">
+                <div class="poster-overlay">
+                    <h3>SEAN STRICKLAND</h3>
+                    <p>HALL OF FAME</p>
+                </div>
             </div>
         </div>
 

@@ -80,7 +80,7 @@ body {
     flex-direction: column;
     align-items: center;
     padding: 3rem 1rem;
-    max-width: 900px;
+    max-width: 1200px;
     margin: 0 auto;
     width: 100%;
 }
@@ -110,8 +110,75 @@ body {
     }
 }
 
+/* Arena Container & Posters */
+.arena-container {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.fighter-poster {
+    width: 250px;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 3px solid var(--border-color);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.fighter-poster:hover {
+    border-color: var(--primary-red);
+    box-shadow: 0 0 20px rgba(217, 28, 28, 0.4);
+    transform: translateY(-5px);
+}
+
+.fighter-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(30%) contrast(120%);
+    transition: filter 0.3s ease;
+}
+
+.fighter-poster:hover img {
+    filter: grayscale(0%) contrast(120%);
+}
+
+.poster-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 100%);
+    padding: 2rem 1rem 1rem;
+    text-align: center;
+}
+
+.poster-overlay h3 {
+    font-family: 'Oswald', sans-serif;
+    color: var(--text-main);
+    font-size: 1.5rem;
+    margin-bottom: 0.2rem;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.poster-overlay p {
+    color: var(--gold);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
 /* Drop Zone */
 .drop-zone {
+    flex: 1;
     width: 100%;
     background-color: var(--panel-bg);
     border: 3px dashed var(--border-color);
@@ -316,6 +383,18 @@ body {
 }
 
 /* Responsive */
+@media (max-width: 900px) {
+    .arena-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .fighter-poster {
+        width: 100%;
+        max-width: 400px;
+        height: 300px;
+    }
+}
+
 @media (max-width: 600px) {
     .center-title {
         font-size: 2.5rem;
